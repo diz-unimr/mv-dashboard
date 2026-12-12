@@ -27,7 +27,7 @@ moka = { version = "0.12", features = ["future"] }
 humantime = "2.3"
 
 [dev-dependencies]
-rstest = "0.28"
+rstest = "0.29"
 tower = "0.5"
 httpmock = "0.9"
 
